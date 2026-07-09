@@ -1,0 +1,16 @@
+﻿# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+bin/
+
+# Java
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
